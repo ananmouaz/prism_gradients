@@ -2,7 +2,13 @@
 
 Modern animated gradient backgrounds for Flutter. One GPU shader, five styles, ten palettes. No native code.
 
-<img src="https://raw.githubusercontent.com/ananmouaz/prism_gradients/main/doc/preview.gif" width="320" alt="Mesh, fluted glass, silk, aurora and glow styles">
+<a href="https://github.com/ananmouaz/prism_gradients/releases/download/v0.1.1/prism-promo.mp4">
+  <img src="https://raw.githubusercontent.com/ananmouaz/prism_gradients/main/doc/promo.gif" width="400" alt="Promo: change one word and the whole background changes">
+</a>
+
+**[▶ Watch the 15-second promo with sound](https://github.com/ananmouaz/prism_gradients/releases/download/v0.1.1/prism-promo.mp4)**
+
+<img src="https://raw.githubusercontent.com/ananmouaz/prism_gradients/main/doc/preview.gif" width="260" alt="Mesh, fluted glass, silk, aurora and glow styles">
 
 ## Install
 

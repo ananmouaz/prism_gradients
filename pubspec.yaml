@@ -1,6 +1,6 @@
 name: prism_gradients
 description: Modern animated gradient backgrounds for Flutter. Mesh, aurora, silk, glow and linear styles with fluted glass and film grain, rendered by one GPU shader.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/ananmouaz/prism_gradients
 repository: https://github.com/ananmouaz/prism_gradients
 issue_tracker: https://github.com/ananmouaz/prism_gradients/issues

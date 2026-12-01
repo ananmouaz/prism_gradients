@@ -1,3 +1,8 @@
+## 0.1.1
+
+* README: promo video and animated preview.
+* Supports Dart 3.6+ / Flutter 3.27+.
+
 ## 0.1.0
 
 * First release.

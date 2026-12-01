@@ -1,0 +1,24 @@
+# Publishes to pub.dev when a tag like v0.2.0 is pushed.
+# One-time setup: pub.dev > prism_gradients > Admin > Automated publishing >
+# enable GitHub Actions, repository ananmouaz/prism_gradients, tag pattern v{{version}}.
+name: Publish to pub.dev
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+*']
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write # OIDC token that pub.dev trusts instead of a password
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1 # sets up the pub.dev OIDC credentials
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - run: flutter pub publish --force
